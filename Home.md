@@ -7,6 +7,8 @@ Fruit is a simple object-store API layer that abstracts common DAO-type persiste
 
 The name comes from the first letters of OBject STore which means 'fruit' in german.
 
+Fruit is OSGi compatible.
+
 Table of Content
 ----------------
 
