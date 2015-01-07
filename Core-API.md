@@ -7,7 +7,7 @@ Core API
 Identifiable
 ------------
 
-The `Identifiable` interface represents entities a respective `Repository` manages. It uses a generic parameter for the type of key by which an instance is identified. The interface provides methods to set and retrieve this key.
+The `Identifiable` interface represents an entity that is managed by a respective `Repository`. It uses a generic parameter for the type of key by which an instance is identified. The interface provides methods to set and retrieve this key.
 
 ```java
 /**
@@ -45,7 +45,7 @@ class SomeEntity implements Identifiable<Long> {
 Repository
 ----------
 
-The `org.cdlflex.fruit.Repository` class is the centrepiece of the fruit API. It represents a very generic [DAO (Data Access Object)](https://en.wikipedia.org/wiki/Data_access_object) that manages instances of type `org.cdlflex.fruit.Identifiable`.
+The `org.cdlflex.fruit.Repository` class is the centrepiece of the fruit API. It represents a generic [DAO (Data Access Object)](https://en.wikipedia.org/wiki/Data_access_object) that manages instances of type `org.cdlflex.fruit.Identifiable`.
 
 It provides basic CRUD (Create, Read, Update, Delete) functionality by the following methods
 
